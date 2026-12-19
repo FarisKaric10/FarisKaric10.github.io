@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Faris Karic | Portfolio</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%234169e1%22%2F%3E%3Cpath%20fill%3D%22%23ffffff%22%20d%3D%22M7%2016h8v13l11-13h10L22%2031l14%2017H26L15%2034v14H7zm30%200h21v7H45v6h12v7H45v12h-8z%22%2F%3E%3C%2Fsvg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23006699%22%2F%3E%3Cpath%20fill%3D%22%23ffffff%22%20d%3D%22M7%2016h8v13l11-13h10L22%2031l14%2017H26L15%2034v14H7zm30%200h21v7H45v6h12v7H45v12h-8z%22%2F%3E%3C%2Fsvg%3E">
 <style>
 *{box-sizing:border-box}
-:root{color-scheme:dark;--accent:#789fff;--line:#27354e;--muted:#b4c1d9}
-body{margin:0;background:#0b111c;color:#f6faff;font:17px/1.55 system-ui,sans-serif}
+:root{color-scheme:dark;--accent:#62bde7;--line:#263c48;--muted:#b3c7d0}
+body{margin:0;background:#091117;color:#f5fafc;font:17px/1.55 system-ui,sans-serif}
 a{color:inherit;text-decoration:none}
-aside{background:#101722;border-right:1px solid var(--line);position:fixed;inset:0 auto 0 0;width:235px;display:flex;flex-direction:column;padding:38px 22px}
+aside{background:#0e1920;border-right:1px solid var(--line);position:fixed;inset:0 auto 0 0;width:235px;display:flex;flex-direction:column;padding:38px 22px}
 .logo,nav a,.button,.social,summary{display:flex;align-items:center;gap:14px}
 .logo{font-size:20px;letter-spacing:-.7px;font-weight:650;margin-left:10px}
-.logo b{background:var(--accent);color:#101d36;letter-spacing:-2px;border-radius:12px;padding:5px 9px 5px 7px}
+.logo b{background:var(--accent);color:#0e2430;letter-spacing:-2px;border-radius:12px;padding:5px 9px 5px 7px}
 nav{margin-top:85px;display:grid;gap:7px}
 nav a,.social{padding:13px 17px;border-radius:10px;color:var(--muted);font-weight:550;font-size:16px}
-nav a:hover,.social:hover{background:#1b2b49;color:white}
-nav [aria-current]{background:#182c57;color:#abc5ff}
+nav a:hover,.social:hover{background:#193541;color:white}
+nav [aria-current]{background:#003d5c;color:#a7def6}
 svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 .social{margin-top:auto;justify-content:space-between}
 main{margin-left:235px;padding:0 6vw 60px}
@@ -26,29 +26,30 @@ section{max-width:1160px;margin:auto}
 .intro{position:relative;z-index:1}
 small{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:2px;color:var(--accent)}
 h1{font-size:clamp(52px,6.6vw,112px);letter-spacing:-.073em;line-height:1.01;margin:24px 0}
-em{font-style:normal;color:#4169e1}
+em{font-style:normal;color:#006699}
+[data-theme=dark] em{color:#168abd}
 p{color:var(--muted);margin:0 0 27px;max-width:38ch}
-.button{background:var(--accent);color:#101d36;width:fit-content;padding:12px 19px;border-radius:9px;font-weight:650;font-size:16px}
-.button:hover{background:#2853d0}
-.machine{width:49%;position:absolute;right:-4%;background:radial-gradient(closest-side,#1746af52,transparent);pointer-events:none}
+.button{background:var(--accent);color:#0e2430;width:fit-content;padding:12px 19px;border-radius:9px;font-weight:650;font-size:16px}
+.button:hover{background:#005580}
+.machine{width:49%;position:absolute;right:-4%;background:radial-gradient(closest-side,#00669952,transparent);pointer-events:none}
 h2{font-size:28px;letter-spacing:-1px;margin:0 0 20px}
-details{border:1px solid var(--line);border-radius:16px;background:#141e2e;padding:22px}
+details{border:1px solid var(--line);border-radius:16px;background:#13232c;padding:22px}
 summary{cursor:pointer;list-style:none;gap:22px}
 summary::-webkit-details-marker{display:none}
 summary:after{content:'+';margin-left:auto;font-size:26px;color:var(--accent)}
 details[open] summary:after{content:'−'}
 summary b{font-size:21px;display:block;letter-spacing:-.6px}
 summary span{color:var(--muted);font-size:15px}
-.thumb{width:118px;height:86px;border-radius:9px;display:grid;place-items:center;background:repeating-radial-gradient(ellipse at 10% 110%,#789fff 0 2px,#163786 3px 7px);color:white;flex:none}
-.thumb i{font:600 17px monospace;background:#101722;padding:5px 10px;border-radius:6px}
+.thumb{width:118px;height:86px;border-radius:9px;display:grid;place-items:center;background:repeating-radial-gradient(ellipse at 10% 110%,#62bde7 0 2px,#00476b 3px 7px);color:white;flex:none}
+.thumb i{font:600 17px monospace;background:#0e1920;padding:5px 10px;border-radius:6px}
 details p{margin:22px 0 0;max-width:60ch}
 section:not(#home){padding-top:clamp(50px,14vh,165px)}
 #ueber-mich p{max-width:54ch}
-.feature{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border:1px solid var(--line);border-radius:16px;background:#141e2e;padding:22px 26px;color:var(--accent)}
+.feature{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border:1px solid var(--line);border-radius:16px;background:#13232c;padding:22px 26px;color:var(--accent)}
 .feature strong{display:block;color:white;font-size:22px}
 .feature:hover, .social:hover{border-color:var(--accent)}
 .social{border:1px solid var(--line)}
-.social b{background:var(--accent);color:#101d36;border-radius:4px;padding:0 5px}
+.social b{background:var(--accent);color:#0e2430;border-radius:4px;padding:0 5px}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 #kontakt h1{font-size:clamp(48px,6vw,90px)}
 #kontakt .button{font-size:clamp(16px,2.1vw,30px)}
@@ -68,17 +69,17 @@ aside{overflow:auto}
 .switch,.mode{border:1px solid var(--line);border-radius:11px;display:flex;padding:3px}
 button{color:var(--muted);background:none;cursor:pointer;font:650 13px system-ui;border:none;border-radius:8px;display:grid;place-items:center;min-width:42px;height:36px}
 .mode{width:44px;height:44px}
-button[aria-pressed=true]{background:var(--accent);color:#101d36}
+button[aria-pressed=true]{background:var(--accent);color:#0e2430}
 button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 html[lang=de] [lang=en],html[lang=en] [lang=de],html[data-theme=light] .sun,html[data-theme=dark] .moon{display:none}
-html[data-theme=light]{color-scheme:light;--accent:#2451c9;--muted:#475570;--line:#d8e1f3}
-[data-theme=light] body{color:#101d36;background:#f6f9ff}
+html[data-theme=light]{color-scheme:light;--accent:#006699;--muted:#405b68;--line:#d2e2eb}
+[data-theme=light] body{color:#0e2430;background:#f5f9fb}
 [data-theme=light] :is(aside,details,.feature){background:white}
-[data-theme=light] .feature strong{color:#101d36}
-[data-theme=light] :is(nav a:hover,.social:hover,nav [aria-current]){background:#e6eeff;color:#173fa8}
+[data-theme=light] .feature strong{color:#0e2430}
+[data-theme=light] :is(nav a:hover,.social:hover,nav [aria-current]){background:#e1f1f8;color:#004f77}
 [data-theme=light] :is(.button,.social b,button[aria-pressed=true]){color:white}
-[data-theme=light] .button:hover{background:#183fae}
-[data-theme=light] .machine{background:radial-gradient(closest-side,#d2e1ff,transparent)}
+[data-theme=light] .button:hover{background:#004a70}
+[data-theme=light] .machine{background:radial-gradient(closest-side,#d2eaf5,transparent)}
 button:hover{border-color:var(--accent)}
 @media(max-width:720px){
 aside{display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 3vw}
@@ -92,19 +93,13 @@ section:not([hidden]){animation:enter .32s ease-out}
 @keyframes enter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
 body,aside,nav a,details,.feature,.button,.thumb,.social,button{transition:background-color .22s,color .22s,transform .23s,border-color .23s,box-shadow .23s}
 @media(hover:hover){
-.feature:hover,details:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 30px #164bd626}
+.feature:hover,details:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 30px #00669926}
 details:hover .thumb{transform:rotate(-3deg) scale(1.05)}
 .button:hover{transform:translateY(-2px)}
 }}
 
-.button,.social b,button[aria-pressed=true]{background:#4169e1;color:white}
+.button,.social b,button[aria-pressed=true]{background:#006699;color:white}
 .machine{height:auto;stroke:none;fill:none;overflow:visible}
-@media(prefers-reduced-motion:no-preference){
- .drive{animation:turn 84s linear infinite}
- .driven{animation:turn 54s linear infinite reverse}
- @keyframes turn{to{transform:rotate(360deg)}}
- .machine.paused .drive,.machine.paused .driven{animation-play-state:paused}
-}
 .motion{position:absolute;bottom:12px;right:0;border:1px solid var(--line);border-radius:50%;height:40px;min-width:40px}
 .motion svg{width:16px;height:16px;fill:currentColor;stroke:none}
 .motion[aria-pressed=true] .pause,.motion[aria-pressed=false] .play{display:none}
@@ -114,7 +109,7 @@ details:hover .thumb{transform:rotate(-3deg) scale(1.05)}
 </head>
 <body>
 <aside>
-<a class="logo" href="#home" aria-label="Faris Karic – Home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#4169e1"/><path fill="#ffffff" d="M7 16h8v13l11-13h10L22 31l14 17H26L15 34v14H7zm30 0h21v7H45v6h12v7H45v12h-8z"/></svg><span>Faris Karic</span></a>
+<a class="logo" href="#home" aria-label="Faris Karic – Home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#006699"/><path fill="#ffffff" d="M7 16h8v13l11-13h10L22 31l14 17H26L15 34v14H7zm30 0h21v7H45v6h12v7H45v12h-8z"/></svg><span>Faris Karic</span></a>
 <nav aria-label="Hauptmenü">
 <a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/></svg>Home</a>
 <a href="#ueber-mich"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span lang="de">Über mich</span><span lang="en">About me</span></a>
@@ -139,23 +134,7 @@ details:hover .thumb{transform:rotate(-3deg) scale(1.05)}
 <p><span lang="de">Hier zeige ich meine Projekte und was ich beim Entwickeln lerne.</span><span lang="en">Here I share my projects and what I learn while building them.</span></p>
 <a class="button" href="#kontakt"><span lang="de">Kontakt aufnehmen</span><span lang="en">Get in touch</span> <span>→</span></a>
 </div>
-<svg class="machine" viewBox="0 0 460 420" aria-hidden="true"><defs><linearGradient id="blue" x2="75%" y2="100%"><stop offset="0.00" stop-color="#b2d8ff"/><stop offset="0.20" stop-color="#638dff"/><stop offset="0.40" stop-color="#4169e1"/><stop offset="0.60" stop-color="#204ac3"/><stop offset="0.80" stop-color="#123294"/><stop offset="1.00" stop-color="#4169e1"/></linearGradient><linearGradient id="steel" x2="75%" y2="100%"><stop offset="0.00" stop-color="#ffffff"/><stop offset="0.20" stop-color="#bad4ff"/><stop offset="0.40" stop-color="#7797c9"/><stop offset="0.60" stop-color="#d4e4ff"/><stop offset="0.80" stop-color="#6488c7"/><stop offset="1.00" stop-color="#294888"/></linearGradient><linearGradient id="edge" x2="75%" y2="100%"><stop offset="0.00" stop-color="#f5fbff"/><stop offset="0.25" stop-color="#b4ccf6"/><stop offset="0.50" stop-color="#688bbd"/><stop offset="0.75" stop-color="#e5f2ff"/><stop offset="1.00" stop-color="#56729e"/></linearGradient></defs><g transform="translate(162 254) rotate(-36.86989764584402)"><g class="drive">
-<path id="gear28" fill-rule="evenodd" d="M127.10 -10.10L131.28 -8.58L134.99 -8.23L138.74 -7.37L142.49 -6.15L146.24 -4.61L149.97 -2.80L149.97 2.80L146.24 4.61L142.49 6.15L138.74 7.37L134.99 8.23L131.28 8.58L127.10 10.10L126.16 18.44L129.90 20.84L133.44 22.01L136.90 23.69L140.29 25.71L143.60 28.04L146.84 30.64L145.59 36.10L141.55 37.04L137.55 37.70L133.62 38.06L129.78 38.07L126.08 37.58L121.67 38.13L118.89 46.05L122.00 49.23L125.20 51.15L128.20 53.56L131.05 56.29L133.76 59.29L136.34 62.55L133.91 67.59L129.75 67.61L125.71 67.36L121.80 66.84L118.05 65.99L114.55 64.69L110.13 64.25L105.67 71.35L107.99 75.14L110.68 77.73L113.07 80.74L115.24 84.04L117.21 87.57L119.00 91.32L115.51 95.69L111.46 94.79L107.57 93.65L103.87 92.26L100.41 90.61L97.28 88.56L93.07 87.14L87.14 93.07L88.56 97.28L90.61 100.41L92.26 103.87L93.65 107.57L94.79 111.46L95.69 115.51L91.32 119.00L87.57 117.21L84.04 115.24L80.74 113.07L77.73 110.68L75.14 107.99L71.35 105.67L64.25 110.13L64.69 114.55L65.99 118.05L66.84 121.80L67.36 125.71L67.61 129.75L67.59 133.91L62.55 136.34L59.29 133.76L56.29 131.05L53.56 128.20L51.15 125.20L49.23 122.00L46.05 118.89L38.13 121.67L37.58 126.08L38.07 129.78L38.06 133.62L37.70 137.55L37.04 141.55L36.10 145.59L30.64 146.84L28.04 143.60L25.71 140.29L23.69 136.90L22.01 133.44L20.84 129.90L18.44 126.16L10.10 127.10L8.58 131.28L8.23 134.99L7.37 138.74L6.15 142.49L4.61 146.24L2.80 149.97L-2.80 149.97L-4.61 146.24L-6.15 142.49L-7.37 138.74L-8.23 134.99L-8.58 131.28L-10.10 127.10L-18.44 126.16L-20.84 129.90L-22.01 133.44L-23.69 136.90L-25.71 140.29L-28.04 143.60L-30.64 146.84L-36.10 145.59L-37.04 141.55L-37.70 137.55L-38.06 133.62L-38.07 129.78L-37.58 126.08L-38.13 121.67L-46.05 118.89L-49.23 122.00L-51.15 125.20L-53.56 128.20L-56.29 131.05L-59.29 133.76L-62.55 136.34L-67.59 133.91L-67.61 129.75L-67.36 125.71L-66.84 121.80L-65.99 118.05L-64.69 114.55L-64.25 110.13L-71.35 105.67L-75.14 107.99L-77.73 110.68L-80.74 113.07L-84.04 115.24L-87.57 117.21L-91.32 119.00L-95.69 115.51L-94.79 111.46L-93.65 107.57L-92.26 103.87L-90.61 100.41L-88.56 97.28L-87.14 93.07L-93.07 87.14L-97.28 88.56L-100.41 90.61L-103.87 92.26L-107.57 93.65L-111.46 94.79L-115.51 95.69L-119.00 91.32L-117.21 87.57L-115.24 84.04L-113.07 80.74L-110.68 77.73L-107.99 75.14L-105.67 71.35L-110.13 64.25L-114.55 64.69L-118.05 65.99L-121.80 66.84L-125.71 67.36L-129.75 67.61L-133.91 67.59L-136.34 62.55L-133.76 59.29L-131.05 56.29L-128.20 53.56L-125.20 51.15L-122.00 49.23L-118.89 46.05L-121.67 38.13L-126.08 37.58L-129.78 38.07L-133.62 38.06L-137.55 37.70L-141.55 37.04L-145.59 36.10L-146.84 30.64L-143.60 28.04L-140.29 25.71L-136.90 23.69L-133.44 22.01L-129.90 20.84L-126.16 18.44L-127.10 10.10L-131.28 8.58L-134.99 8.23L-138.74 7.37L-142.49 6.15L-146.24 4.61L-149.97 2.80L-149.97 -2.80L-146.24 -4.61L-142.49 -6.15L-138.74 -7.37L-134.99 -8.23L-131.28 -8.58L-127.10 -10.10L-126.16 -18.44L-129.90 -20.84L-133.44 -22.01L-136.90 -23.69L-140.29 -25.71L-143.60 -28.04L-146.84 -30.64L-145.59 -36.10L-141.55 -37.04L-137.55 -37.70L-133.62 -38.06L-129.78 -38.07L-126.08 -37.58L-121.67 -38.13L-118.89 -46.05L-122.00 -49.23L-125.20 -51.15L-128.20 -53.56L-131.05 -56.29L-133.76 -59.29L-136.34 -62.55L-133.91 -67.59L-129.75 -67.61L-125.71 -67.36L-121.80 -66.84L-118.05 -65.99L-114.55 -64.69L-110.13 -64.25L-105.67 -71.35L-107.99 -75.14L-110.68 -77.73L-113.07 -80.74L-115.24 -84.04L-117.21 -87.57L-119.00 -91.32L-115.51 -95.69L-111.46 -94.79L-107.57 -93.65L-103.87 -92.26L-100.41 -90.61L-97.28 -88.56L-93.07 -87.14L-87.14 -93.07L-88.56 -97.28L-90.61 -100.41L-92.26 -103.87L-93.65 -107.57L-94.79 -111.46L-95.69 -115.51L-91.32 -119.00L-87.57 -117.21L-84.04 -115.24L-80.74 -113.07L-77.73 -110.68L-75.14 -107.99L-71.35 -105.67L-64.25 -110.13L-64.69 -114.55L-65.99 -118.05L-66.84 -121.80L-67.36 -125.71L-67.61 -129.75L-67.59 -133.91L-62.55 -136.34L-59.29 -133.76L-56.29 -131.05L-53.56 -128.20L-51.15 -125.20L-49.23 -122.00L-46.05 -118.89L-38.13 -121.67L-37.58 -126.08L-38.07 -129.78L-38.06 -133.62L-37.70 -137.55L-37.04 -141.55L-36.10 -145.59L-30.64 -146.84L-28.04 -143.60L-25.71 -140.29L-23.69 -136.90L-22.01 -133.44L-20.84 -129.90L-18.44 -126.16L-10.10 -127.10L-8.58 -131.28L-8.23 -134.99L-7.37 -138.74L-6.15 -142.49L-4.61 -146.24L-2.80 -149.97L2.80 -149.97L4.61 -146.24L6.15 -142.49L7.37 -138.74L8.23 -134.99L8.58 -131.28L10.10 -127.10L18.44 -126.16L20.84 -129.90L22.01 -133.44L23.69 -136.90L25.71 -140.29L28.04 -143.60L30.64 -146.84L36.10 -145.59L37.04 -141.55L37.70 -137.55L38.06 -133.62L38.07 -129.78L37.58 -126.08L38.13 -121.67L46.05 -118.89L49.23 -122.00L51.15 -125.20L53.56 -128.20L56.29 -131.05L59.29 -133.76L62.55 -136.34L67.59 -133.91L67.61 -129.75L67.36 -125.71L66.84 -121.80L65.99 -118.05L64.69 -114.55L64.25 -110.13L71.35 -105.67L75.14 -107.99L77.73 -110.68L80.74 -113.07L84.04 -115.24L87.57 -117.21L91.32 -119.00L95.69 -115.51L94.79 -111.46L93.65 -107.57L92.26 -103.87L90.61 -100.41L88.56 -97.28L87.14 -93.07L93.07 -87.14L97.28 -88.56L100.41 -90.61L103.87 -92.26L107.57 -93.65L111.46 -94.79L115.51 -95.69L119.00 -91.32L117.21 -87.57L115.24 -84.04L113.07 -80.74L110.68 -77.73L107.99 -75.14L105.67 -71.35L110.13 -64.25L114.55 -64.69L118.05 -65.99L121.80 -66.84L125.71 -67.36L129.75 -67.61L133.91 -67.59L136.34 -62.55L133.76 -59.29L131.05 -56.29L128.20 -53.56L125.20 -51.15L122.00 -49.23L118.89 -46.05L121.67 -38.13L126.08 -37.58L129.78 -38.07L133.62 -38.06L137.55 -37.70L141.55 -37.04L145.59 -36.10L146.84 -30.64L143.60 -28.04L140.29 -25.71L136.90 -23.69L133.44 -22.01L129.90 -20.84L126.16 -18.44ZM-22.00 0.00a22 22 0 1 0 44 0a22 22 0 1 0 -44 0ZM61.70 0.00a23 23 0 1 0 46 0a23 23 0 1 0 -46 0ZM19.35 73.35a23 23 0 1 0 46 0a23 23 0 1 0 -46 0ZM-65.35 73.35a23 23 0 1 0 46 0a23 23 0 1 0 -46 0ZM-107.70 0.00a23 23 0 1 0 46 0a23 23 0 1 0 -46 0ZM-65.35 -73.35a23 23 0 1 0 46 0a23 23 0 1 0 -46 0ZM19.35 -73.35a23 23 0 1 0 46 0a23 23 0 1 0 -46 0Z"/>
-<use href="#gear28" fill="url(#blue)" stroke="url(#edge)" stroke-width=".6" stroke-linejoin="round"/>
-<circle r="119" stroke="#0c245e" opacity=".55" stroke-width="2"/>
-<circle r="117" stroke="#ebf6ff" opacity=".6" stroke-width=".9"/>
-<path d="M-43.00 0.00a43 43 0 1 0 86 0a43 43 0 1 0 -86 0ZM-22.00 0.00a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z" fill-rule="evenodd" fill="url(#edge)" stroke="#132956" stroke-width="1"/>
-<circle r="26" stroke="#304674" stroke-width="2"/>
-<circle r="39" stroke="#fff" opacity=".8" stroke-width="1"/>
-</g></g><g transform="translate(346 116) rotate(153.13010235415598)"><g class="driven">
-<path id="gear18" fill-rule="evenodd" d="M77.05 -8.30L84.20 -7.88L87.33 -7.60L90.49 -6.82L93.66 -5.69L96.82 -4.25L99.97 -2.52L99.97 2.52L96.82 4.25L93.66 5.69L90.49 6.82L87.33 7.60L84.20 7.88L77.05 8.30L75.25 18.56L81.82 21.40L84.66 22.73L87.36 24.54L89.95 26.68L92.44 29.12L94.80 31.82L93.08 36.56L89.53 37.11L86.06 37.38L82.70 37.36L79.46 37.01L76.43 36.20L69.57 34.15L64.36 43.17L69.57 48.09L71.78 50.31L73.70 52.94L75.40 55.84L76.90 58.98L78.20 62.33L74.96 66.19L71.44 65.49L68.09 64.56L64.93 63.39L62.01 61.96L59.44 60.16L53.69 55.89L45.71 62.58L48.92 68.98L50.25 71.83L51.15 74.95L51.76 78.26L52.09 81.72L52.17 85.32L47.80 87.83L44.73 85.97L41.90 83.95L39.33 81.78L37.08 79.43L35.28 76.86L31.34 70.88L21.55 74.44L22.38 81.56L22.65 84.68L22.43 87.93L21.87 91.24L21.00 94.61L19.84 98.01L14.88 98.89L12.63 96.09L10.66 93.22L8.99 90.30L7.68 87.32L6.86 84.29L5.21 77.32L-5.21 77.32L-6.86 84.29L-7.68 87.32L-8.99 90.30L-10.66 93.22L-12.63 96.09L-14.88 98.89L-19.84 98.01L-21.00 94.61L-21.87 91.24L-22.43 87.93L-22.65 84.68L-22.38 81.56L-21.55 74.44L-31.34 70.88L-35.28 76.86L-37.08 79.43L-39.33 81.78L-41.90 83.95L-44.73 85.97L-47.80 87.83L-52.17 85.32L-52.09 81.72L-51.76 78.26L-51.15 74.95L-50.25 71.83L-48.92 68.98L-45.71 62.58L-53.69 55.89L-59.44 60.16L-62.01 61.96L-64.93 63.39L-68.09 64.56L-71.44 65.49L-74.96 66.19L-78.20 62.33L-76.90 58.98L-75.40 55.84L-73.70 52.94L-71.78 50.31L-69.57 48.09L-64.36 43.17L-69.57 34.15L-76.43 36.20L-79.46 37.01L-82.70 37.36L-86.06 37.38L-89.53 37.11L-93.08 36.56L-94.80 31.82L-92.44 29.12L-89.95 26.68L-87.36 24.54L-84.66 22.73L-81.82 21.40L-75.25 18.56L-77.05 8.30L-84.20 7.88L-87.33 7.60L-90.49 6.82L-93.66 5.69L-96.82 4.25L-99.97 2.52L-99.97 -2.52L-96.82 -4.25L-93.66 -5.69L-90.49 -6.82L-87.33 -7.60L-84.20 -7.88L-77.05 -8.30L-75.25 -18.56L-81.82 -21.40L-84.66 -22.73L-87.36 -24.54L-89.95 -26.68L-92.44 -29.12L-94.80 -31.82L-93.08 -36.56L-89.53 -37.11L-86.06 -37.38L-82.70 -37.36L-79.46 -37.01L-76.43 -36.20L-69.57 -34.15L-64.36 -43.17L-69.57 -48.09L-71.78 -50.31L-73.70 -52.94L-75.40 -55.84L-76.90 -58.98L-78.20 -62.33L-74.96 -66.19L-71.44 -65.49L-68.09 -64.56L-64.93 -63.39L-62.01 -61.96L-59.44 -60.16L-53.69 -55.89L-45.71 -62.58L-48.92 -68.98L-50.25 -71.83L-51.15 -74.95L-51.76 -78.26L-52.09 -81.72L-52.17 -85.32L-47.80 -87.83L-44.73 -85.97L-41.90 -83.95L-39.33 -81.78L-37.08 -79.43L-35.28 -76.86L-31.34 -70.88L-21.55 -74.44L-22.38 -81.56L-22.65 -84.68L-22.43 -87.93L-21.87 -91.24L-21.00 -94.61L-19.84 -98.01L-14.88 -98.89L-12.63 -96.09L-10.66 -93.22L-8.99 -90.30L-7.68 -87.32L-6.86 -84.29L-5.21 -77.32L5.21 -77.32L6.86 -84.29L7.68 -87.32L8.99 -90.30L10.66 -93.22L12.63 -96.09L14.88 -98.89L19.84 -98.01L21.00 -94.61L21.87 -91.24L22.43 -87.93L22.65 -84.68L22.38 -81.56L21.55 -74.44L31.34 -70.88L35.28 -76.86L37.08 -79.43L39.33 -81.78L41.90 -83.95L44.73 -85.97L47.80 -87.83L52.17 -85.32L52.09 -81.72L51.76 -78.26L51.15 -74.95L50.25 -71.83L48.92 -68.98L45.71 -62.58L53.69 -55.89L59.44 -60.16L62.01 -61.96L64.93 -63.39L68.09 -64.56L71.44 -65.49L74.96 -66.19L78.20 -62.33L76.90 -58.98L75.40 -55.84L73.70 -52.94L71.78 -50.31L69.57 -48.09L64.36 -43.17L69.57 -34.15L76.43 -36.20L79.46 -37.01L82.70 -37.36L86.06 -37.38L89.53 -37.11L93.08 -36.56L94.80 -31.82L92.44 -29.12L89.95 -26.68L87.36 -24.54L84.66 -22.73L81.82 -21.40L75.25 -18.56ZM-15.00 0.00a15 15 0 1 0 30 0a15 15 0 1 0 -30 0ZM42.45 0.00a12 12 0 1 0 24 0a12 12 0 1 0 -24 0ZM4.83 51.79a12 12 0 1 0 24 0a12 12 0 1 0 -24 0ZM-56.05 32.00a12 12 0 1 0 24 0a12 12 0 1 0 -24 0ZM-56.05 -32.00a12 12 0 1 0 24 0a12 12 0 1 0 -24 0ZM4.83 -51.79a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z"/>
-<use href="#gear18" fill="url(#steel)" stroke="url(#edge)" stroke-width=".6" stroke-linejoin="round"/>
-<circle r="69" stroke="#0c245e" opacity=".55" stroke-width="2"/>
-<circle r="67" stroke="#ebf6ff" opacity=".6" stroke-width=".9"/>
-<path d="M-29.00 0.00a29 29 0 1 0 58 0a29 29 0 1 0 -58 0ZM-15.00 0.00a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z" fill-rule="evenodd" fill="url(#edge)" stroke="#132956" stroke-width="1"/>
-<circle r="19" stroke="#304674" stroke-width="2"/>
-<circle r="25" stroke="#fff" opacity=".8" stroke-width="1"/>
-</g></g></svg><button type="button" class="motion" aria-pressed="false" aria-label="Animation pausieren"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pause" d="M3 2h4v12H3zm6 0h4v12H9z"/><path class="play" d="M4 1l10 7-10 7z"/></svg></button>
+<canvas class="machine" width="1020" height="780" aria-hidden="true"></canvas><button type="button" class="motion" aria-pressed="false" aria-label="Animation pausieren"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pause" d="M3 2h4v12H3zm6 0h4v12H9z"/><path class="play" d="M4 1l10 7-10 7z"/></svg></button>
 </div>
 <a href="#projekte" class="feature"><span><small><span lang="de">Aktuelles Projekt</span><span lang="en">Featured project</span></small><strong><span lang="de">Mein Portfolio</span><span lang="en">My portfolio</span></strong></span><span><span lang="de">Projekte ansehen →</span><span lang="en">View projects →</span></span></a>
 </section>
@@ -195,7 +174,7 @@ const motion=document.querySelector('.motion');
 let paused=false;
 motion.onclick=()=>{
  paused=!paused;
- document.querySelector('.machine').classList.toggle('paused',paused);
+ refresh();
  motion.setAttribute('aria-pressed',String(paused));
  labels();
 };
@@ -232,6 +211,114 @@ function zeigeSeite(){
 window.addEventListener('hashchange',zeigeSeite);
 zeigeSeite();
 
+// Orthografische Isometrie: die drei Raumachsen sind gleich verkürzt.
+const canvas=document.querySelector('.machine'), c=canvas.getContext('2d');
+const {cos,sin,PI,sqrt}=Math, tau=2*PI, k=1/sqrt(3), depth=29;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let elapsed=0, last=null, frame=0;
+function circle(x,y,r,reverse=false){
+ return Array.from({length:64},(_,i)=>{
+  let a=(reverse?-1:1)*tau*i/64;
+  return [x+r*cos(a),y+r*sin(a)];
+ });
+}
+function gear(n,x,y){
+ const R=n*5, base=R*cos(PI/9), start=Math.max(base,R-10), outline=[];
+ function flank(r){
+  const a=Math.acos(Math.min(1,base/r));
+  return (PI/2-.16)/n+Math.tan(PI/9)-PI/9-Math.tan(a)+a;
+ }
+ const edge=[[R-12.5,flank(start)+.014]];
+ for(let i=0;i<=5;i++){const r=start+(R+10-start)*i/5; edge.push([r,flank(r)]);}
+ for(let i=0;i<n;i++) for(const side of [-1,1]){
+  for(const [r,a] of side<0?edge:edge.slice().reverse()){
+   const t=tau*i/n+side*a;
+   outline.push([r*cos(t),r*sin(t)]);
+  }
+ }
+ const big=n===28, bore=big?22:15, hub=big?43:29, count=big?6:5;
+ const loops=[outline,circle(0,0,bore,true)];
+ for(let i=0;i<count;i++){
+  const t=tau*i/count;
+  loops.push(circle(R*.605*cos(t),R*.605*sin(t),big?23:12,true));
+ }
+ return {n,R,x,y,big,bore,hub,loops};
+}
+// Achsabstand 230, Projektion entlang der um 30° geneigten Achse.
+const pair=[gear(28,192,226),gear(18,192+230/sqrt(2),226-230/sqrt(6))];
+function brushed(g,colors){
+ const grad=c.createLinearGradient(g.x-g.R,g.y-g.R*k,g.x+g.R,g.y+g.R*k);
+ colors.forEach((v,i)=>grad.addColorStop(i/(colors.length-1),v));
+ return grad;
+}
+function build(g,loops,z,h,angle,faces){
+ const a=cos(angle),b=sin(angle), path=new Path2D();
+ for(const loop of loops){
+  const pts=loop.map(([u,v])=>[g.x+u*a-v*b,g.y-z+(u*b+v*a)*k]);
+  path.moveTo(...pts[0]);
+  pts.forEach(([x,y],i)=>{
+    path.lineTo(x,y);
+    const [X,Y]=pts[(i+1)%pts.length];
+    if(X>=x)return;
+    const dx=X-x,dy=(Y-y)/k,L=Math.hypot(dx,dy);
+    const intensity=.42+.31*(-dx-dy)/L+.18*Math.pow(Math.max(0,(-.8*dx+.6*dy)/L),12);
+    const lum=Math.round(9+(g.big?24:44)*intensity);
+    faces.push({x,y,X,Y,h,color:'hsl(200,'+(g.big?87:30)+'%,'+lum+'%)'});
+  });
+  path.closePath();
+ }
+ return path;
+}
+function walls(faces){
+ faces.sort((a,b)=>a.y+a.Y-b.y-b.Y);
+ for(const {x,y,X,Y,h,color} of faces){
+  c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.lineTo(X,Y+h);c.lineTo(x,y+h);c.closePath();
+  c.fillStyle=c.strokeStyle=color;c.lineWidth=.55;c.fill();c.stroke();
+ }
+}
+function ring(g,r,z,color,width){
+ c.beginPath();c.ellipse(g.x,g.y-z,r,r*k,0,0,tau);
+ c.strokeStyle=color;c.lineWidth=width;c.stroke();
+}
+function render(){
+ c.setTransform(2,0,0,2,0,0);c.clearRect(0,0,510,390);
+ const sides=[], hubs=[];
+ for(const g of pair){
+  const angle=-PI/4+(g.big?elapsed*tau/84000:PI+PI/18-elapsed*tau/54000);
+  g.path=build(g,g.loops,0,depth,angle,sides);
+  g.cap=build({...g,big:false},[circle(0,0,g.hub),circle(0,0,g.bore,true)],10,10,0,hubs);
+ }
+ walls(sides);
+ for(const g of pair){
+  c.fillStyle=brushed(g,g.big?['#8bcce6','#0076ac','#006699','#004e79','#1684ad']:['#f5fbff','#8cb1c5','#dcecf4','#7b9bae','#c1d9e7']);
+  c.fill(g.path,'evenodd');c.strokeStyle=g.big?'#70c6e8':'#eafaff';c.lineWidth=.8;c.stroke(g.path);
+  ring(g,g.R-21,0,'#00334d',1.8);ring(g,g.R-23,0,'#d7f6ff',.7);
+  ring(g,g.hub+4,0,'#00334d',1.4);
+ }
+ walls(hubs);
+ for(const g of pair){
+  c.fillStyle=brushed(g,['#628fa8','#f8fdff','#83a8bb','#ffffff','#5c849a']);
+  c.fill(g.cap,'evenodd');c.strokeStyle='#cbe9fa';c.lineWidth=.9;c.stroke(g.cap);
+  ring(g,g.bore+3,10,'#35566a',1.5);ring(g,g.hub-3,10,'#577687',.9);
+ }
+}
+function tick(t){
+ if(last===null||t-last>=32){
+  if(last!==null)elapsed+=t-last;
+  last=t;render();
+ }
+ frame=requestAnimationFrame(tick);
+}
+function refresh(){
+ cancelAnimationFrame(frame);last=null;
+ if(document.hidden||canvas.closest('section').hidden)return;
+ render();
+ if(!paused&&!reduced.matches)frame=requestAnimationFrame(tick);
+}
+document.addEventListener('visibilitychange',refresh);
+window.addEventListener('hashchange',refresh);
+reduced.addEventListener('change',refresh);
+refresh();
 </script>
 </body>
 </html>
