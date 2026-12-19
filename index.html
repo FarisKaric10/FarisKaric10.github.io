@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Faris Karic | Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23bba5ff%22%2F%3E%3Cpath%20fill%3D%22%2313121c%22%20d%3D%22M7%2016h8v13l11-13h10L22%2031l14%2017H26L15%2034v14H7zm30%200h21v7H45v6h12v7H45v12h-8z%22%2F%3E%3C%2Fsvg%3E">
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--accent:#b4a2ff;--line:#303039;--muted:#b0b0bf}
@@ -61,59 +62,123 @@ main{margin:0;padding:0 6vw 40px}.hero{padding:52px 0 30px;min-height:0;display:
 h1{font-size:clamp(45px,12vw,70px)}canvas{position:static;width:85%;max-width:320px;display:block;margin:10px auto 0}
 details{padding:16px}summary{gap:12px}.thumb{width:60px;height:64px}summary b{font-size:18px}summary span{font-size:14px}
 }
+.logo svg{width:42px;height:42px;stroke:none}
+aside{overflow:auto}
+.tools{margin-top:auto;padding-top:24px;display:flex;align-items:center;gap:12px;justify-content:center}
+.switch,.mode{border:1px solid var(--line);border-radius:11px;display:flex;padding:3px}
+button{color:var(--muted);background:none;cursor:pointer;font:650 13px system-ui;border:none;border-radius:8px;display:grid;place-items:center;min-width:42px;height:36px}
+.mode{width:44px;height:44px}
+button[aria-pressed=true]{background:var(--accent);color:#171324}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+html[lang=de] [lang=en],html[lang=en] [lang=de],html[data-theme=light] .sun,html[data-theme=dark] .moon{display:none}
+html[data-theme=light]{color-scheme:light;--accent:#6042bb;--muted:#595869;--line:#dedce9}
+[data-theme=light] body{color:#19182a;background:#f8f8fd}
+[data-theme=light] :is(aside,details,.feature){background:white}
+[data-theme=light] .feature strong{color:#19182a}
+[data-theme=light] :is(nav a:hover,.social:hover,nav [aria-current]){background:#eee9ff;color:#4e319f}
+[data-theme=light] :is(.button,.social b,button[aria-pressed=true]){color:white}
+[data-theme=light] .button:hover{background:#4930a1}
+[data-theme=light] canvas{background:radial-gradient(closest-side,#e3dcff,transparent)}
+button:hover{border-color:var(--accent)}
+@media(max-width:720px){
+aside{display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 3vw}
+nav{grid-column:1/-1;grid-row:2}
+.tools{padding:0;gap:6px;margin:0}
+.logo svg{width:36px;height:36px}
+}
+@media(max-width:365px){.logo span{display:none}}
+@media(prefers-reduced-motion:no-preference){
+section:not([hidden]){animation:enter .32s ease-out}
+@keyframes enter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+body,aside,nav a,details,.feature,.button,.thumb,.social,button{transition:background-color .22s,color .22s,transform .23s,border-color .23s,box-shadow .23s}
+@media(hover:hover){
+.feature:hover,details:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 30px #4938a522}
+details:hover .thumb{transform:rotate(-3deg) scale(1.05)}
+.button:hover{transform:translateY(-2px)}
+}}
 </style>
 </head>
 <body>
 <aside>
-<a class="logo" href="#home" aria-label="Faris Karic – Home"><b>FK</b><span>Faris Karic</span></a>
+<a class="logo" href="#home" aria-label="Faris Karic – Home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#bba5ff"/><path fill="#13121c" d="M7 16h8v13l11-13h10L22 31l14 17H26L15 34v14H7zm30 0h21v7H45v6h12v7H45v12h-8z"/></svg><span>Faris Karic</span></a>
 <nav aria-label="Hauptmenü">
 <a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/></svg>Home</a>
-<a href="#ueber-mich"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Über mich</a>
-<a href="#projekte"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="2"/><path d="M2 20h20M10 8l-2.5 2.5L10 13m4-5 2.5 2.5L14 13"/></svg>Projekte</a>
-<a href="#kontakt"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Kontakt</a>
+<a href="#ueber-mich"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span lang="de">Über mich</span><span lang="en">About me</span></a>
+<a href="#projekte"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="2"/><path d="M2 20h20M10 8l-2.5 2.5L10 13m4-5 2.5 2.5L14 13"/></svg><span lang="de">Projekte</span><span lang="en">Projects</span></a>
+<a href="#kontakt"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
 </nav>
 
-</aside>
+<div class="tools">
+<div class="switch" role="group" aria-label="Sprache / Language">
+<button data-locale="de" aria-label="Deutsch">DE</button><button data-locale="en" aria-label="English">EN</button>
+</div>
+<button class="mode" aria-label="Farbmodus">
+<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg>
+</button></div></aside>
 <main>
 <section id="home">
 <div class="hero">
 <div class="intro">
 <small>Portfolio / Faris Karic</small>
-<h1>Hallo, ich<br>bin <em>Faris.</em></h1>
-<p>Hier zeige ich meine Projekte und was ich beim Entwickeln lerne.</p>
-<a class="button" href="#kontakt">Kontakt aufnehmen <span>→</span></a>
+<h1><span lang="de">Hallo, ich<br>bin </span><span lang="en">Hello, I’m<br></span><em>Faris.</em></h1>
+<p><span lang="de">Hier zeige ich meine Projekte und was ich beim Entwickeln lerne.</span><span lang="en">Here I share my projects and what I learn while building them.</span></p>
+<a class="button" href="#kontakt"><span lang="de">Kontakt aufnehmen</span><span lang="en">Get in touch</span> <span>→</span></a>
 </div>
 <canvas width="1100" height="1000" aria-hidden="true"></canvas>
 </div>
-<a href="#projekte" class="feature"><span><small>Aktuelles Projekt</small><strong>Mein Portfolio</strong></span><span>Projekte ansehen →</span></a>
+<a href="#projekte" class="feature"><span><small><span lang="de">Aktuelles Projekt</span><span lang="en">Featured project</span></small><strong><span lang="de">Mein Portfolio</span><span lang="en">My portfolio</span></strong></span><span><span lang="de">Projekte ansehen →</span><span lang="en">View projects →</span></span></a>
 </section>
 <section id="ueber-mich" hidden>
-<small>Über mich / Faris Karic</small>
-<h1>Ich bin <em>Faris.</em></h1>
-<p>Ich lerne Webentwicklung, indem ich eigene Ideen umsetze. Den Anfang macht diese Website.</p>
-<p>Von der ersten HTML-Seite bis zur eigenen Domain entwickle ich mein Portfolio Schritt für Schritt weiter. Hier teile ich meine Projekte und die Erfahrungen, die ich dabei sammle.</p>
-<a class="button" href="#projekte">Meine Projekte →</a>
+<small><span lang="de">Über mich / Faris Karic</span><span lang="en">About me / Faris Karic</span></small>
+<h1><span lang="de">Ich bin </span><span lang="en">I’m </span><em>Faris.</em></h1>
+<p><span lang="de">Ich lerne Webentwicklung, indem ich eigene Ideen umsetze. Den Anfang macht diese Website.</span><span lang="en">I’m learning web development by building things, starting with this website.</span></p>
+<p><span lang="de">Von der ersten HTML-Seite bis zur eigenen Domain entwickle ich mein Portfolio Schritt für Schritt weiter. Hier teile ich meine Projekte und die Erfahrungen, die ich dabei sammle.</span><span lang="en">I’ve taken this portfolio from a single HTML page to a site on my own domain. As I build new projects, I’ll share them here along with what I learned.</span></p>
+<a class="button" href="#projekte"><span lang="de">Meine Projekte →</span><span lang="en">My projects →</span></a>
 </section>
 <section id="projekte" hidden>
-<small>Projekte / Faris Karic</small>
-<h1>Meine Projekte<em>.</em></h1>
+<small><span lang="de">Projekte / Faris Karic</span><span lang="en">Projects / Faris Karic</span></small>
+<h1><span lang="de">Meine Projekte</span><span lang="en">My projects</span><em>.</em></h1>
 <!-- Für ein weiteres Projekt den gesamten details-Block kopieren. -->
 <details>
-<summary><div class="thumb" aria-hidden="true"><i>&lt;/&gt;</i></div><div><b>Projekt 01</b><span>Mein Portfolio · In Arbeit</span></div></summary>
-<p>Mein erstes Webprojekt ist diese Seite. Ich habe sie mit HTML, CSS und JavaScript aufgebaut und unter meiner eigenen Domain veröffentlicht.</p>
+<summary><div class="thumb" aria-hidden="true"><i>&lt;/&gt;</i></div><div><b><span lang="de">Projekt 01</span><span lang="en">Project 01</span></b><span><span lang="de">Mein Portfolio · In Arbeit</span><span lang="en">My portfolio · In progress</span></span></div></summary>
+<p><span lang="de">Mein erstes Webprojekt ist diese Seite. Ich habe sie mit HTML, CSS und JavaScript aufgebaut und unter meiner eigenen Domain veröffentlicht.</span><span lang="en">This portfolio is my first web project. I built it with HTML, CSS and JavaScript and published it on my own domain.</span></p>
 </details>
 </section>
 <section id="kontakt" hidden>
-<small>Kontakt / Faris Karic</small>
-<h1>Schreib mir<em>.</em></h1>
-<p>Hast du eine Frage zu einem Projekt oder eine Idee für eine Zusammenarbeit? Ich freue mich auf deine Nachricht.</p>
+<small><span lang="de">Kontakt / Faris Karic</span><span lang="en">Contact / Faris Karic</span></small>
+<h1><span lang="de">Schreib mir</span><span lang="en">Get in touch</span><em>.</em></h1>
+<p><span lang="de">Hast du eine Frage zu einem Projekt oder eine Idee für eine Zusammenarbeit? Ich freue mich auf deine Nachricht.</span><span lang="en">Have a question about a project or an idea for working together? I’d love to hear from you.</span></p>
 <a class="button" href="mailto:kontakt@kfaris.at">kontakt@kfaris.at ↗</a>
-<a class="social" href="https://www.linkedin.com/in/faris-karic-64a839202/" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">in</b> Mein LinkedIn-Profil ↗</a>
+<a class="social" href="https://www.linkedin.com/in/faris-karic-64a839202/" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">in</b> <span lang="de">Mein LinkedIn-Profil</span><span lang="en">My LinkedIn profile</span> ↗</a>
 </section>
 </main>
 <script>
+const root=document.documentElement;
+const mode=document.querySelector('.mode');
+const locales=document.querySelectorAll('[data-locale]');
+function load(k){try{return localStorage.getItem('kf-'+k)}catch{return null}}
+function save(k,v){try{localStorage.setItem('kf-'+k,v)}catch{}}
+root.lang=load('lang')==='en'?'en':'de';
+root.dataset.theme=load('theme')==='light'?'light':'dark';
+function labels(){
+ const en=root.lang==='en';
+ const light=root.dataset.theme==='light';
+ mode.title=light?(en?'Switch to dark mode':'Dunkles Design einschalten'):(en?'Switch to light mode':'Helles Design einschalten');
+ mode.setAttribute('aria-label',mode.title);
+ locales.forEach(b=>b.setAttribute('aria-pressed',String(root.lang===b.dataset.locale)));
+ document.querySelector('nav').setAttribute('aria-label',en?'Main menu':'Hauptmenü');
+}
+mode.onclick=()=>{
+ root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
+ save('theme',root.dataset.theme);labels();
+};
+locales.forEach(b=>b.onclick=()=>{
+ root.lang=b.dataset.locale;save('lang',root.lang);labels();zeigeSeite();
+});
+labels();
 function zeigeSeite(){
-  const titel = new Map([['home','Portfolio'],['ueber-mich','Über mich'],['projekte','Projekte'],['kontakt','Kontakt']]);
+  const titel = root.lang==="en" ? new Map([["home","Portfolio"],["ueber-mich","About me"],["projekte","Projects"],["kontakt","Contact"]]) : new Map([['home','Portfolio'],['ueber-mich','Über mich'],['projekte','Projekte'],['kontakt','Kontakt']]);
   const id = location.hash.slice(1);
   const ziel = titel.has(id) ? id : 'home';
   document.querySelectorAll('section').forEach(s => s.hidden = s.id !== ziel);
